@@ -2,7 +2,7 @@
 
 Designer and Builder | June–August 2025
 
-## My contribution
+## Project Overview
 
 - Developed a wearable ultrasonic obstacle-detection prototype with audio and vibration feedback for people with visual impairments.
 - Designed and 3D-printed the enclosure, iterating on component placement, wiring, and wearable fit.
